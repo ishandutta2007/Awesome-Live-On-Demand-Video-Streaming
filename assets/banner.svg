@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300" role="img" aria-label="Awesome Live &amp; On-Demand Video Streaming">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d1a"/>
+      <stop offset="50%" stop-color="#111936"/>
+      <stop offset="100%" stop-color="#1b1238"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <radialGradient id="glowCenter" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#090d1a" stop-opacity="0.92"/>
+      <stop offset="70%" stop-color="#090d1a" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#090d1a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Animated Waveform / Equalizer Bars (Background Layer) -->
+  <g opacity="0.28">
+    <rect x="60" y="110" width="10" height="80" rx="5" fill="#38bdf8">
+      <animate attributeName="height" values="40;140;40" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="130;80;130" dur="2.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="85" y="90" width="10" height="120" rx="5" fill="#818cf8">
+      <animate attributeName="height" values="120;50;120" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="90;125;90" dur="1.8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="110" y="120" width="10" height="60" rx="5" fill="#c084fc">
+      <animate attributeName="height" values="50;130;50" dur="2.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="125;85;125" dur="2.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1080" y="100" width="10" height="100" rx="5" fill="#f472b6">
+      <animate attributeName="height" values="110;45;110" dur="2.0s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="95;127;95" dur="2.0s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1105" y="80" width="10" height="140" rx="5" fill="#818cf8">
+      <animate attributeName="height" values="55;135;55" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="122;82;122" dur="2.4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1130" y="115" width="10" height="70" rx="5" fill="#38bdf8">
+      <animate attributeName="height" values="90;35;90" dur="1.9s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="105;132;105" dur="1.9s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Animated Protocol Pills (Peripheral Background Layer) -->
+  <g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">
+    <g transform="translate(170, 48)">
+      <rect x="-36" y="-14" width="72" height="28" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2" opacity="0.85"/>
+      <text y="4" fill="#38bdf8">RTMP / SRT</text>
+      <animateTransform attributeName="transform" type="translate" values="170,48; 170,40; 170,48" dur="4s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(1030, 48)">
+      <rect x="-40" y="-14" width="80" height="28" rx="14" fill="#1e293b" stroke="#f472b6" stroke-width="1.2" opacity="0.85"/>
+      <text y="4" fill="#f472b6">WebRTC / WHIP</text>
+      <animateTransform attributeName="transform" type="translate" values="1030,48; 1030,56; 1030,48" dur="3.6s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(210, 252)">
+      <rect x="-42" y="-14" width="84" height="28" rx="14" fill="#1e293b" stroke="#818cf8" stroke-width="1.2" opacity="0.85"/>
+      <text y="4" fill="#818cf8">HLS / MPEG-DASH</text>
+      <animateTransform attributeName="transform" type="translate" values="210,252; 210,244; 210,252" dur="4.2s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(990, 252)">
+      <rect x="-36" y="-14" width="72" height="28" rx="14" fill="#1e293b" stroke="#34d399" stroke-width="1.2" opacity="0.85"/>
+      <text y="4" fill="#34d399">ABR &amp; VOD</text>
+      <animateTransform attributeName="transform" type="translate" values="990,252; 990,244; 990,252" dur="3.8s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- Center Foreground Backdrop (Guarantees Title & Subtitle Visibility) -->
+  <ellipse cx="600" cy="150" rx="430" ry="95" fill="url(#glowCenter)"/>
+
+  <!-- Foreground Title & Subtitle -->
+  <g text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="132" font-size="36" font-weight="800" fill="#ffffff" letter-spacing="0.5">
+      Awesome Live &amp; On-Demand Video Streaming
+    </text>
+    <rect x="460" y="150" width="280" height="4" rx="2" fill="url(#accentGrad)"/>
+    <text x="600" y="182" font-size="17" font-weight="500" fill="#cbd5e1">
+      Curated SaaS Platforms, Open-Source Engines, Transcoders &amp; Players
+    </text>
+  </g>
+</svg>
